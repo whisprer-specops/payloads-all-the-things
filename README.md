@@ -1,3 +1,34 @@
+<!-- repo-convergence:readme-header:start -->
+<!-- repo-convergence:language=FILL_ME -->
+# payloads-all-the-things
+
+<p align="center">
+  <a href="https://github.com/whisprer/payloads-all-the-things/releases">
+    <img src="https://img.shields.io/github/v/release/whisprer/payloads-all-the-things?color=4CAF50&label=release" alt="Release Version">
+  </a>
+  <a href="https://github.com/whisprer/payloads-all-the-things/blob/main/LICENSE">
+    <img src="https://img.shields.io/badge/license-Hybrid-green.svg" alt="License">
+  </a>
+  <img src="https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20macOS-lightgrey.svg" alt="Platform">
+  <a href="https://github.com/whisprer/payloads-all-the-things/actions/workflows/ci.yml">
+    <img src="https://img.shields.io/github/actions/workflow/status/whisprer/payloads-all-the-things/ci.yml?label=build" alt="Build Status">
+  </a>
+</p>
+
+[![GitHub](https://img.shields.io/badge/GitHub-whisprer%2Fpayloads-all-the-things-blue?logo=github&style=flat-square)](https://github.com/whisprer/payloads-all-the-things)
+![Commits](https://img.shields.io/github/commit-activity/m/whisprer/payloads-all-the-things?label=commits)
+![Last Commit](https://img.shields.io/github/last-commit/whisprer/payloads-all-the-things)
+![Issues](https://img.shields.io/github/issues/whisprer/payloads-all-the-things)
+[![Version](https://img.shields.io/badge/version-3.1.1-blue.svg)](https://github.com/whisprer/payloads-all-the-things)
+[![Platform](https://img.shields.io/badge/platform-Windows%2010%2F11-lightgrey.svg)](https://www.microsoft.com/windows)
+[![Language](https://img.shields.io/badge/language-FILL_ME-blue.svg)](#)
+[![Status](https://img.shields.io/badge/Status-Alpha%20Release-orange?style=flat-square)](#)
+
+<p align="center">
+  <img src="/assets/payloads-all-the-things-banner.png" width="850" alt="payloads-all-the-things Banner">
+</p>
+<!-- repo-convergence:readme-header:end -->
+
 # Payloads All The Things 
 
 A list of useful payloads and bypasses for Web Application Security.
